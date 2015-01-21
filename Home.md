@@ -1,3 +1,3 @@
-Welcome to the norman3.github.io wiki!
-
-# test
+# Profile
+- name : Kiho.Hong
+- e-mail : swear013.at.gmail.com
